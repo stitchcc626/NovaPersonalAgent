@@ -26,7 +26,12 @@ jobs:
           retention-days: 1
   build-release:
     needs: bake-documents
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        runner: [macos-26, macos-15]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 180
     env:
       FLUTTER_SUPPRESS_ANALYTICS: 'true'
@@ -123,7 +128,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ipa-build-evidence-${{ github.run_id }}
+          name: ipa-build-evidence-${{ github.run_id }}-${{ matrix.runner }}
           path: |
             ${{ env.NOVA_CI_ROOT }}/xcodebuild.log
             ${{ runner.temp }}/nearside-unsigned.ipa.sha256
