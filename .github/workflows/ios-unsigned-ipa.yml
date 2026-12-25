@@ -123,7 +123,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ipa-build-evidence-${{ github.run_id }}-${{ matrix.runner }}
+          name: ipa-build-evidence-${{ github.run_id }}
           path: |
             ${{ env.NOVA_CI_ROOT }}/xcodebuild.log
             ${{ runner.temp }}/nearside-unsigned.ipa.sha256
