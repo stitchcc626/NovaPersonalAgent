@@ -242,11 +242,11 @@
     },
     {
       "name": "xz-libs",
-      "version": "5.8.4-r0",
-      "filename": "xz-libs-5.8.4-r0.apk",
-      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.21/main/aarch64/xz-libs-5.8.4-r0.apk",
-      "sha256": "d110bed012e0902491ea8ca186a28fd1fdef026405434e10aee0c6f87bbcca4d",
-      "apkindex_checksum": "Q1CKGu/9X05BM9eouQKALJ88+fhm8="
+      "version": "5.8.5-r0",
+      "filename": "xz-libs-5.8.5-r0.apk",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.21/main/aarch64/xz-libs-5.8.5-r0.apk",
+      "sha256": "c0a16cf894fdf519b2267c34243452c3fed9120dd9d528eafda7ce249c1212b1",
+      "apkindex_checksum": "Q1J0nIhu9AVfFSP+8TYsBJO1Aq64I="
     },
     {
       "name": "zlib",
