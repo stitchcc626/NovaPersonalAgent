@@ -26,12 +26,7 @@ jobs:
           retention-days: 1
   build-release:
     needs: bake-documents
-    strategy:
-      fail-fast: false
-      max-parallel: 2
-      matrix:
-        runner: [macos-26, macos-15]
-    runs-on: ${{ matrix.runner }}
+    runs-on: macos-26
     timeout-minutes: 180
     env:
       FLUTTER_SUPPRESS_ANALYTICS: 'true'
