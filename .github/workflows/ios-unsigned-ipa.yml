@@ -65,6 +65,9 @@ jobs:
           git clone --depth 1 --branch 3.44.6 https://github.com/flutter/flutter.git "$NOVA_CI_ROOT/flutter-sdk"
           echo "$NOVA_CI_ROOT/flutter-sdk/bin" >> "$GITHUB_PATH"
           "$NOVA_CI_ROOT/flutter-sdk/bin/flutter" --version
+      - name: Install Metal Toolchain
+        run: sudo xcodebuild -downloadComponent MetalToolchain
+
       - uses: actions/download-artifact@v4
         with:
           name: ios-documents-${{ github.run_id }}
